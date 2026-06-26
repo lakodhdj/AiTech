@@ -1,0 +1,31 @@
+.taskTheory {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--accent-bg);
+  overflow: hidden;
+}
+
+.taskTheoryToggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.taskTheoryBody {
+  padding: 0 14px 14px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.taskTheoryBody p {
+  margin: 0 0 8px;
+}

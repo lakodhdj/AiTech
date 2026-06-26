@@ -1,0 +1,244 @@
+.landing {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 32px 0 48px;
+}
+
+.landingHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.landingHeader h1 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.landingHeader p {
+  font-size: 17px;
+  margin: 0;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.landingInnovations {
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--accent-border);
+  background: linear-gradient(135deg, var(--accent-bg) 0%, var(--surface) 55%);
+  box-shadow: var(--shadow);
+}
+
+.innovationsBadge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-hover);
+  background: var(--surface);
+  border: 1px solid var(--accent-border);
+  margin-bottom: 10px;
+}
+
+.landingInnovations h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.innovationsLead {
+  margin: 0 0 16px;
+  color: var(--text-muted);
+  max-width: 720px;
+  line-height: 1.55;
+}
+
+.langShowcase {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.langShowcaseItem {
+  margin: 0;
+}
+
+.langShowcaseCard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  box-sizing: border-box;
+}
+
+.langShowcaseCard:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.langShowcaseName {
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--text-h);
+}
+
+.langShowcaseDesc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.45;
+  flex: 1;
+}
+
+.langShowcaseAction {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-hover);
+}
+
+.landingTasks {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.landingTasksHeader h2 {
+  margin: 0 0 6px;
+  font-size: 24px;
+}
+
+.landingTasksHeader p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.landingTasksHint {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.landingLangBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.landingLangBlockHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.landingLangBlockHead h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.landingLangLink {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
+.landingLangLink:hover {
+  text-decoration: underline;
+}
+
+.landingTaskGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.landingTaskCard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.1s;
+}
+
+.landingTaskCard:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+  transform: translateY(-1px);
+}
+
+.landingTaskLang {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-hover);
+}
+
+.landingTaskTitle {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-h);
+}
+
+.landingTaskMeta {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.landingCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.card p {
+  color: var(--text-muted);
+}
+
+.landingFooter {
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  .landingHeader h1 {
+    font-size: 32px;
+  }
+}

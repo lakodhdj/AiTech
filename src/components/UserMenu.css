@@ -1,0 +1,53 @@
+.userButton {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text-h);
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.userButton:hover {
+  background: var(--accent-bg);
+  border-color: var(--border-strong);
+}
+
+.userMenu {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.userAvatar {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.userProfileLink {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.userName {
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.userRole {
+  font-size: 11px;
+}
+
+.userActions {
+  display: flex;
+  gap: 8px;
+}

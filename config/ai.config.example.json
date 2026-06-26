@@ -1,0 +1,6 @@
+{
+  "openaiApiKey": "sk-вставьте-сюда-ваш-ключ",
+  "model": "gpt-5.4-mini",
+  "baseUrl": "https://api.openai.com",
+  "proxy": ""
+}

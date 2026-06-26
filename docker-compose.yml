@@ -1,0 +1,31 @@
+services:
+  ai-teach:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai-teach
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-3001}:3001"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "3001"
+      NODE_ENV: production
+    volumes:
+      - ai-teach-data:/app/data
+      - ./config:/app/config
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3001/api/health').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  ai-teach-data:

@@ -1,0 +1,346 @@
+.progress {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.progressLoading {
+  padding: 24px;
+  color: var(--text-muted);
+}
+
+.progressError {
+  padding: 24px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.progressError h1 {
+  margin-top: 0;
+}
+
+.progressError .hint {
+  margin: 12px 0 16px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.progressHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progressHeader h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.progressHeader p {
+  color: var(--text-muted);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+
+.statCard {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.statCard h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+.statValue {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 0;
+  color: var(--accent-hover);
+}
+
+.statTotal {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 4px 0 0;
+}
+
+.categoryProgress,
+.taskAttempts {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.categoryProgress h2,
+.taskAttempts h2 {
+  margin: 0 0 14px;
+}
+
+.categoryList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.categoryItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.categoryName {
+  min-width: 100px;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.categoryBar {
+  flex: 1;
+  height: 8px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.categoryFill {
+  height: 100%;
+  background: linear-gradient(90deg, #86efac, #4ade80);
+  transition: width 0.3s ease;
+}
+
+.categoryNumbers {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.attemptsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.attemptItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+}
+
+.attemptTask {
+  flex: 1;
+  font-weight: 500;
+}
+
+.attemptCount {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.attemptStatus {
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.attemptStatus.solved {
+  background: var(--accent-bg);
+  color: var(--success);
+  border: 1px solid var(--border-strong);
+}
+
+.attemptStatus.unsolved {
+  background: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.progressInlineError {
+  color: #b91c1c;
+  margin: 0;
+}
+
+.progressPanel {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.progressPanel h2 {
+  margin: 0 0 10px;
+}
+
+.streakCard .statValue {
+  color: #16a34a;
+}
+
+.exportActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.achievementsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.achievementCard {
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.achievementCard.earned {
+  border-color: var(--border-strong);
+  background: var(--accent-bg);
+}
+
+.achievementCard.locked {
+  opacity: 0.72;
+}
+
+.achievementIcon {
+  font-size: 28px;
+}
+
+.achievementCard h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.achievementCard p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.achievementBadge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--success);
+}
+
+.achievementBadge.muted {
+  color: var(--text-muted);
+}
+
+.leaderboardHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.leaderboardHeader h2 {
+  margin: 0;
+}
+
+.anonymousToggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.leaderboardMe {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--text-h);
+}
+
+.leaderboardTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.leaderboardTable th,
+.leaderboardTable td {
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.leaderboardTable tr.isMe {
+  background: var(--accent-bg);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .statCard {
+    padding: 12px;
+  }
+
+  .statValue {
+    font-size: 32px;
+  }
+
+  .achievementsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .attemptItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .categoryItem {
+    flex-wrap: wrap;
+  }
+
+  .categoryName {
+    min-width: auto;
+    width: 100%;
+  }
+
+  .leaderboardPanel {
+    overflow-x: auto;
+  }
+
+  .leaderboardTable {
+    min-width: 480px;
+    font-size: 13px;
+  }
+
+  .exportActions {
+    flex-direction: column;
+  }
+
+  .exportActions .secondaryButton {
+    width: 100%;
+  }
+}

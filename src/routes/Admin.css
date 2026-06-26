@@ -1,0 +1,293 @@
+.admin {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.adminRecovery {
+  margin-bottom: 16px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.adminRecovery h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.adminTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.adminTabs button {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.adminTabs button.active {
+  background: var(--accent-bg);
+  border-color: var(--border-strong);
+  color: var(--text-h);
+}
+
+.adminOverview {
+  margin-bottom: 16px;
+}
+
+.adminStatGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.adminStat {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.adminStat strong {
+  display: block;
+  font-size: 28px;
+  color: var(--accent-hover);
+}
+
+.adminTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.adminTable th,
+.adminTable td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.adminTable tr {
+  cursor: pointer;
+}
+
+.adminTable tr.active {
+  background: var(--accent-bg);
+}
+
+.adminSplit {
+  display: grid;
+  grid-template-columns: 1fr minmax(260px, 340px);
+  gap: 16px;
+}
+
+.adminStudentPanel {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.adminStudentPanel h3 {
+  margin-top: 0;
+}
+
+.adminAchievementList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.adminAchievementList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.adminList {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.adminList li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.adminCheckbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.adminHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .adminSplit {
+    grid-template-columns: 1fr;
+  }
+
+  .adminGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.recoveryCodeValue {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.adminHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.adminHeader h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.adminHeader p {
+  color: var(--text-muted);
+}
+
+.adminGrid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 16px;
+}
+
+.adminSidebar {
+  position: sticky;
+  top: 88px;
+  align-self: flex-start;
+  max-height: calc(100vh - 110px);
+  overflow: auto;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.adminToolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.adminMain {
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow);
+}
+
+.editorHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.adminMessage {
+  margin: 0;
+  color: var(--accent-hover);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.adminForm {
+  display: grid;
+  gap: 14px;
+}
+
+.adminRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.adminForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.adminForm input,
+.adminForm textarea,
+.adminForm select {
+  min-height: 40px;
+}
+
+.adminForm .codeArea {
+  min-height: 190px;
+  font-family: var(--mono);
+  font-size: 14px;
+}
+
+.adminForm fieldset {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  background: var(--surface-elevated);
+}
+
+.adminForm legend {
+  padding: 0 8px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.formActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 900px) {
+  .adminGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .adminSidebar {
+    position: relative;
+    top: auto;
+    max-height: none;
+  }
+}

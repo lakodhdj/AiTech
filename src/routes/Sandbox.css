@@ -1,0 +1,76 @@
+.sandbox {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 960px;
+}
+
+.sandboxHeader h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.sandboxHeader p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.sandboxToolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.sandboxToolbar label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.sandboxResult {
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.sandboxResult h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.sandbox .resultBlock {
+  padding: 12px;
+  border-radius: var(--radius-sm);
+}
+
+.sandbox .resultBlock.success {
+  background: var(--accent-bg);
+  border: 1px solid var(--border-strong);
+}
+
+.sandbox .resultBlock.failure {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.sandbox .logs {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sandbox .logLine {
+  margin: 0;
+  padding: 8px;
+  background: var(--surface-elevated);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  overflow-x: auto;
+}

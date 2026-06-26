@@ -1,0 +1,67 @@
+.codeEditor {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: var(--editor-bg);
+}
+
+.codeEditor .token.comment,
+.codeEditor .token.prolog,
+.codeEditor .token.doctype,
+.codeEditor .token.cdata {
+  color: #86efac;
+}
+
+.codeEditor .token.punctuation {
+  color: #bbf7d0;
+}
+
+.codeEditor .token.property,
+.codeEditor .token.tag,
+.codeEditor .token.boolean,
+.codeEditor .token.number,
+.codeEditor .token.constant,
+.codeEditor .token.symbol {
+  color: #6ee7b7;
+}
+
+.codeEditor .token.selector,
+.codeEditor .token.attr-name,
+.codeEditor .token.string,
+.codeEditor .token.char,
+.codeEditor .token.builtin {
+  color: #a7f3d0;
+}
+
+.codeEditor .token.operator,
+.codeEditor .token.entity,
+.codeEditor .token.url,
+.codeEditor .token.variable {
+  color: #fde68a;
+}
+
+.codeEditor .token.atrule,
+.codeEditor .token.attr-value,
+.codeEditor .token.function,
+.codeEditor .token.class-name {
+  color: #bef264;
+}
+
+.codeEditor .token.keyword {
+  color: #4ade80;
+}
+
+.codeEditorTextarea,
+.codeEditor pre {
+  min-height: 260px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--editor-text) !important;
+}
+
+.codeEditorTextarea {
+  background: transparent !important;
+  outline: none;
+  caret-color: var(--editor-text);
+}
